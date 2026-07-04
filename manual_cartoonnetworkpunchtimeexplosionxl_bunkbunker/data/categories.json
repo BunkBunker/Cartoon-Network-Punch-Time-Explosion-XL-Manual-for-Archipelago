@@ -1,0 +1,77 @@
+{
+  "Character Shop": {
+    "hidden": true,
+    "yaml_option": [
+      "Character_Shop_enabled"
+    ]
+  },
+  "Stage Shop": {
+    "hidden": true,
+    "yaml_option": [
+      "Stage_Shop_enabled"
+    ]
+  },
+  "Skin Shop": {
+    "hidden": true,
+    "yaml_option": [
+      "Skin_Shop_enabled"
+    ]
+  },
+  "Clip Shop": {
+    "hidden": true,
+    "yaml_option": [
+      "Clip_Shop_enabled"
+    ]
+  },
+  "Simple Arcade": {
+    "hidden": true,
+    "yaml_option": [
+      "Simple_Arcade_enabled"
+    ]
+  },
+  "Full Arcade": {
+    "hidden": true,
+    "yaml_option": [
+      "Full_Arcade_enabled"
+    ]
+  },
+  "Minigame": {
+    "hidden": true,
+    "yaml_option": [
+      "Minigame_Checks_Score_Over_70"
+    ]
+  },
+  "Silly": {
+    "hidden": true,
+    "yaml_option": [
+      "Silly_Extra_Checks"
+    ]
+  },
+  "Mirror": {
+    "hidden": true,
+    "yaml_option": [
+      "Mirror_Checks"
+    ]
+  },
+  "Starter": {
+    "hidden": true
+  },
+  "Points": {
+    "hidden": true
+  },
+  "Points for Character 1": {
+    "hidden": true
+  },
+  "Points for Character 2": {
+    "hidden": true
+  },
+  "Points for 2 Clips": {
+    "hidden": true
+  },
+  "Points for Skins": {
+    "hidden": true
+  },
+  "Points for Stage": {
+    "hidden": true
+  }
+}

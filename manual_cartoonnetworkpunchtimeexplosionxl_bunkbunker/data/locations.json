@@ -1,0 +1,2817 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+  "data": [
+    {
+      "region": "Cartoon Network Punch Time Explosion XL",
+      "name": "Win 1 Game Vs CPU Standard or Custom",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "",
+      "x": 123,
+      "y": 290
+    },
+    {
+      "name": "1500 Point Character 1",
+      "region": "Shop",
+      "category": [
+        "Character Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Character 1:1|",
+      "x": 150,
+      "y": 92
+    },
+    {
+      "name": "1500 Point Character 2",
+      "region": "Shop",
+      "category": [
+        "Character Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Character 1:2|",
+      "x": 150,
+      "y": 92
+    },
+    {
+      "name": "1500 Point Character 3",
+      "region": "Shop 5",
+      "category": [
+        "Character Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Character 1:3|",
+      "x": 150,
+      "y": 275
+    },
+    {
+      "name": "1200 Point Character 1",
+      "region": "Shop 2",
+      "category": [
+        "Character Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Character 2:1|",
+      "x": 150,
+      "y": 140
+    },
+    {
+      "name": "1200 Point Character 2",
+      "region": "Shop 2",
+      "category": [
+        "Character Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Character 2:2|",
+      "x": 150,
+      "y": 140
+    },
+    {
+      "name": "1200 Point Character 3",
+      "region": "Shop 3",
+      "category": [
+        "Character Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Character 2:3|",
+      "x": 150,
+      "y": 185
+    },
+    {
+      "name": "1200 Point Character 4",
+      "region": "Shop 3",
+      "category": [
+        "Character Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Character 2:4|",
+      "x": 150,
+      "y": 185
+    },
+    {
+      "name": "1200 Point Character 5",
+      "region": "Shop 4",
+      "category": [
+        "Character Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Character 2:5|",
+      "x": 150,
+      "y": 230
+    },
+    {
+      "name": "Stage 1",
+      "region": "Shop",
+      "category": [
+        "Stage Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Stage:1|",
+      "x": 150,
+      "y": 388
+    },
+    {
+      "name": "Stage 2",
+      "region": "Shop 2",
+      "category": [
+        "Stage Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Stage:2|",
+      "x": 150,
+      "y": 436
+    },
+    {
+      "name": "Stage 3",
+      "region": "Shop 3",
+      "category": [
+        "Stage Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Stage:3|",
+      "x": 150,
+      "y": 481
+    },
+    {
+      "name": "Stage 4",
+      "region": "Shop 4",
+      "category": [
+        "Stage Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Stage:4|",
+      "x": 150,
+      "y": 526
+    },
+    {
+      "name": "Stage 5",
+      "region": "Shop 5",
+      "category": [
+        "Stage Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Stage:5|",
+      "x": 150,
+      "y": 571
+    },
+    {
+      "name": "Clip 1",
+      "region": "Shop",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:1|",
+      "x": 450,
+      "y": 92
+    },
+    {
+      "name": "Clip 2 ",
+      "region": "Shop",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:1|",
+      "x": 450,
+      "y": 92
+    },
+    {
+      "name": "Clip 3",
+      "region": "Shop",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:2|",
+      "x": 450,
+      "y": 92
+    },
+    {
+      "name": "Clip 4",
+      "region": "Shop",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:2|",
+      "x": 450,
+      "y": 92
+    },
+    {
+      "name": "Clip 5",
+      "region": "Shop",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:3|",
+      "x": 450,
+      "y": 92
+    },
+    {
+      "name": "Clip 6",
+      "region": "Shop",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:3|",
+      "x": 450,
+      "y": 92
+    },
+    {
+      "name": "Clip 7",
+      "region": "Shop 2",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:4|",
+      "x": 450,
+      "y": 140
+    },
+    {
+      "name": "Clip 8",
+      "region": "Shop 2",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:4|",
+      "x": 450,
+      "y": 140
+    },
+    {
+      "name": "Clip 9",
+      "region": "Shop 2",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:5|",
+      "x": 450,
+      "y": 140
+    },
+    {
+      "name": "Clip 10",
+      "region": "Shop 2",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:5|",
+      "x": 450,
+      "y": 140
+    },
+    {
+      "name": "Clip 11",
+      "region": "Shop 2",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:6|",
+      "x": 450,
+      "y": 140
+    },
+    {
+      "name": "Clip 12",
+      "region": "Shop 2",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:6|",
+      "x": 450,
+      "y": 140
+    },
+    {
+      "name": "Clip 13",
+      "region": "Shop 3",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:7|",
+      "x": 450,
+      "y": 185
+    },
+    {
+      "name": "Clip 14",
+      "region": "Shop 3",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:7|",
+      "x": 450,
+      "y": 185
+    },
+    {
+      "name": "Clip 15",
+      "region": "Shop 3",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:8|",
+      "x": 450,
+      "y": 185
+    },
+    {
+      "name": "Clip 16",
+      "region": "Shop 3",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:8|",
+      "x": 450,
+      "y": 185
+    },
+    {
+      "name": "Clip 17",
+      "region": "Shop 3",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:9|",
+      "x": 450,
+      "y": 185
+    },
+    {
+      "name": "Clip 18",
+      "region": "Shop 3",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:9|",
+      "x": 450,
+      "y": 185
+    },
+    {
+      "name": "Clip 19",
+      "region": "Shop 4",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:10|",
+      "x": 450,
+      "y": 230
+    },
+    {
+      "name": "Clip 20",
+      "region": "Shop 4",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:10|",
+      "x": 450,
+      "y": 230
+    },
+    {
+      "name": "Clip 21",
+      "region": "Shop 4",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:11|",
+      "x": 450,
+      "y": 230
+    },
+    {
+      "name": "Clip 22",
+      "region": "Shop 4",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:11|",
+      "x": 450,
+      "y": 230
+    },
+    {
+      "name": "Clip 23",
+      "region": "Shop 4",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:12|",
+      "x": 450,
+      "y": 230
+    },
+    {
+      "name": "Clip 24",
+      "region": "Shop 4",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:12|",
+      "x": 450,
+      "y": 230
+    },
+    {
+      "name": "Clip 25",
+      "region": "Shop 5",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:13|",
+      "x": 450,
+      "y": 275
+    },
+    {
+      "name": "Clip 26",
+      "region": "Shop 5",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:13|",
+      "x": 450,
+      "y": 275
+    },
+    {
+      "name": "Clip 27",
+      "region": "Shop 5",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:14|",
+      "x": 450,
+      "y": 275
+    },
+    {
+      "name": "Clip 28",
+      "region": "Shop 5",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:14|",
+      "x": 450,
+      "y": 275
+    },
+    {
+      "name": "Clip 29",
+      "region": "Shop 5",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:15|",
+      "x": 450,
+      "y": 275
+    },
+    {
+      "name": "Clip 30",
+      "region": "Shop 5",
+      "category": [
+        "Clip Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for 2 Clips:15|",
+      "x": 450,
+      "y": 275
+    },
+    {
+      "name": "Character Skin 1",
+      "region": "Shop",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:1|",
+      "x": 450,
+      "y": 388
+    },
+    {
+      "name": "Character Skin 2",
+      "region": "Shop",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:2|",
+      "x": 450,
+      "y": 388
+    },
+    {
+      "name": "Character Skin 3",
+      "region": "Shop",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:3|",
+      "x": 450,
+      "y": 388
+    },
+    {
+      "name": "Character Skin 4",
+      "region": "Shop",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:4|",
+      "x": 450,
+      "y": 388
+    },
+    {
+      "name": "Character Skin 5",
+      "region": "Shop",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:5|",
+      "x": 450,
+      "y": 388
+    },
+    {
+      "name": "Character Skin 6",
+      "region": "Shop 2",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:6|",
+      "x": 450,
+      "y": 436
+    },
+    {
+      "name": "Character Skin 7",
+      "region": "Shop 2",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:7|",
+      "x": 450,
+      "y": 436
+    },
+    {
+      "name": "Character Skin 8",
+      "region": "Shop 2",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:8|",
+      "x": 450,
+      "y": 436
+    },
+    {
+      "name": "Character Skin 9",
+      "region": "Shop 2",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:9|",
+      "x": 450,
+      "y": 436
+    },
+    {
+      "name": "Character Skin 10",
+      "region": "Shop 2",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:10|",
+      "x": 450,
+      "y": 436
+    },
+    {
+      "name": "Character Skin 11",
+      "region": "Shop 3",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:11|",
+      "x": 450,
+      "y": 481
+    },
+    {
+      "name": "Character Skin 12",
+      "region": "Shop 3",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:12|",
+      "x": 450,
+      "y": 481
+    },
+    {
+      "name": "Character Skin 13",
+      "region": "Shop 3",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:13|",
+      "x": 450,
+      "y": 481
+    },
+    {
+      "name": "Character Skin 14",
+      "region": "Shop 3",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:14|",
+      "x": 450,
+      "y": 481
+    },
+    {
+      "name": "Character Skin 15",
+      "region": "Shop 3",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:15|",
+      "x": 450,
+      "y": 481
+    },
+    {
+      "name": "Character Skin 16",
+      "region": "Shop 4",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:16|",
+      "x": 450,
+      "y": 526
+    },
+    {
+      "name": "Character Skin 17",
+      "region": "Shop 4",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:17|",
+      "x": 450,
+      "y": 526
+    },
+    {
+      "name": "Character Skin 18",
+      "region": "Shop 4",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:18|",
+      "x": 450,
+      "y": 526
+    },
+    {
+      "name": "Character Skin 19",
+      "region": "Shop 4",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:19|",
+      "x": 450,
+      "y": 526
+    },
+    {
+      "name": "Character Skin 20",
+      "region": "Shop 4",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:20|",
+      "x": 450,
+      "y": 526
+    },
+    {
+      "name": "Character Skin 21",
+      "region": "Shop 5",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:21|",
+      "x": 450,
+      "y": 571
+    },
+    {
+      "name": "Character Skin 22",
+      "region": "Shop 5",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:22|",
+      "x": 450,
+      "y": 571
+    },
+    {
+      "name": "Character Skin 23",
+      "region": "Shop 5",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:23|",
+      "x": 450,
+      "y": 571
+    },
+    {
+      "name": "Character Skin 24",
+      "region": "Shop 5",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:24|",
+      "x": 450,
+      "y": 571
+    },
+    {
+      "name": "Character Skin 25",
+      "region": "Shop 5",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:25|",
+      "x": 450,
+      "y": 571
+    },
+    {
+      "name": "Character Skin 26",
+      "region": "Shop 5",
+      "category": [
+        "Skin Shop",
+        "Shop"
+      ],
+      "requires": "|@Points for Skins:26|",
+      "x": 450,
+      "y": 571
+    },
+    {
+      "name": "Beat Final Boss",
+      "region": "Final Boss",
+      "victory": false,
+      "category": [
+        "Final Boss"
+      ],
+      "requires": "",
+      "x": 795,
+      "y": 1185
+    },
+    {
+      "name": "Father Unlock Location",
+      "region": "Final Boss",
+      "category": [
+        "Final Boss"
+      ],
+      "requires": "",
+      "x": 795,
+      "y": 1185
+    },
+    {
+      "name": "Vilgax Unlock Location",
+      "region": "Final Boss",
+      "category": [
+        "Final Boss"
+      ],
+      "requires": "",
+      "x": 795,
+      "y": 1185
+    },
+    {
+      "name": "Mojo Jojo Unlock Location",
+      "region": "Final Boss",
+      "category": [
+        "Final Boss"
+      ],
+      "requires": "",
+      "x": 795,
+      "y": 1185
+    },
+    {
+      "name": "Ben 10 Unlock Location",
+      "region": "Chowder: Marzipan",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "x": 140,
+      "y": 280
+    },
+    {
+      "name": "Chowder Stage 1: Complete",
+      "region": "Chowder: Marzipan",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "x": 140,
+      "y": 280
+    },
+    {
+      "name": "Chowder Stage 1: Points",
+      "region": "Chowder: Marzipan",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 140,
+      "y": 280
+    },
+    {
+      "name": "Chowder Stage 2: Completion",
+      "region": "Chowder: Marzipan 2",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "x": 226,
+      "y": 280
+    },
+    {
+      "name": "Chowder Stage 2: Points",
+      "region": "Chowder: Marzipan 2",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 226,
+      "y": 280
+    },
+    {
+      "name": "Chowder Unlock Location",
+      "region": "Chowder: Marzipan 2",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "x": 226,
+      "y": 280
+    },
+    {
+      "name": "Chowder Stage 3: Completion",
+      "region": "Chowder: Marzipan 3",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "x": 308,
+      "y": 280
+    },
+    {
+      "name": "Chowder Stage 3: Points",
+      "region": "Chowder: Marzipan 3",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 308,
+      "y": 280
+    },
+    {
+      "name": "Final Boss: Stage Unlock",
+      "region": "Final Boss",
+      "category": [
+        "Final Boss"
+      ],
+      "requires": "",
+      "x": 795,
+      "y": 1185
+    },
+    {
+      "name": "Chowder Stage 4: Completion",
+      "region": "Chowder: Marzipan 4",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "x": 390,
+      "y": 280
+    },
+    {
+      "name": "Chowder Stage 4: Points",
+      "region": "Chowder: Marzipan 4",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 390,
+      "y": 280
+    },
+    {
+      "name": "Chowder Stage 4: Multiplayer Stage Unlock",
+      "region": "Chowder: Marzipan 4",
+      "category": [
+        "Chowder"
+      ],
+      "requires": "",
+      "x": 390,
+      "y": 280
+    },
+    {
+      "name": "Ben 10 Stage 1: Completion",
+      "region": "Ben 10: Bellwood",
+      "category": [
+        "Ben 10"
+      ],
+      "requires": "",
+      "x": 677,
+      "y": 280
+    },
+    {
+      "name": "Ben 10 Stage 1: Points",
+      "region": "Ben 10: Bellwood",
+      "category": [
+        "Ben 10"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 677,
+      "y": 280
+    },
+    {
+      "name": "Buttercup Unlock Location",
+      "region": "Ben 10: Bellwood",
+      "category": [
+        "Ben 10"
+      ],
+      "requires": "",
+      "x": 677,
+      "y": 280
+    },
+    {
+      "name": "Win 1 PTE Mode Game ",
+      "region": "Cartoon Network Punch Time Explosion XL",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "",
+      "x": 123,
+      "y": 290
+    },
+    {
+      "name": "Win 1 Drones Mode Game",
+      "region": "Cartoon Network Punch Time Explosion XL",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "",
+      "x": 123,
+      "y": 290
+    },
+    {
+      "name": "Ben 10 Stage 2: Completion",
+      "region": "Ben 10: Bellwood 2",
+      "category": [
+        "Ben 10"
+      ],
+      "requires": "|Ben 10|",
+      "x": 795,
+      "y": 280
+    },
+    {
+      "name": "Ben 10 Stage 2: Mine Your Manners Score 70%+",
+      "region": "Ben 10: Bellwood 2",
+      "category": [
+        "Minigame",
+        "Ben 10"
+      ],
+      "requires": "|Ben 10|",
+      "x": 795,
+      "y": 265
+    },
+    {
+      "name": "Ben 10 Stage 2: Points",
+      "region": "Ben 10: Bellwood 2",
+      "category": [
+        "Ben 10"
+      ],
+      "requires": "|Ben 10|",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 795,
+      "y": 280
+    },
+    {
+      "name": "Ben 10 Stage 3: Completion",
+      "region": "Ben 10: Bellwood 3",
+      "category": [
+        "Ben 10"
+      ],
+      "requires": "",
+      "x": 917,
+      "y": 280
+    },
+    {
+      "name": "Ben 10 Stage 3: Points",
+      "region": "Ben 10: Bellwood 3",
+      "category": [
+        "Ben 10"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 917,
+      "y": 280
+    },
+    {
+      "name": "Ben 10 Stage 3: Multiplayer Stage Unlock",
+      "region": "Ben 10: Bellwood 3",
+      "category": [
+        "Ben 10"
+      ],
+      "requires": "",
+      "x": 917,
+      "y": 280
+    },
+    {
+      "name": "Flapjack Unlock Location",
+      "region": "Stormalong",
+      "category": [
+        "Flapjack"
+      ],
+      "requires": "",
+      "x": 1210,
+      "y": 280
+    },
+    {
+      "name": "Flapjack Stage 1: Completion",
+      "region": "Stormalong",
+      "category": [
+        "Flapjack"
+      ],
+      "requires": "|Flapjack|",
+      "x": 1210,
+      "y": 280
+    },
+    {
+      "name": "Flapjack Stage 1: Points",
+      "region": "Stormalong",
+      "category": [
+        "Flapjack"
+      ],
+      "requires": "|Flapjack|",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 1210,
+      "y": 280
+    },
+    {
+      "name": "Captain K'Nuckles Unlock Location",
+      "region": "Stormalong",
+      "category": [
+        "Flapjack"
+      ],
+      "requires": "|Flapjack|",
+      "x": 1210,
+      "y": 280
+    },
+    {
+      "name": "Flapjack Stage 2: Completion",
+      "region": "Stormalong 2",
+      "category": [
+        "Flapjack"
+      ],
+      "requires": "",
+      "x": 1330,
+      "y": 280
+    },
+    {
+      "name": "Flapjack Stage 2: Points",
+      "region": "Stormalong 2",
+      "category": [
+        "Flapjack"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 1330,
+      "y": 280
+    },
+    {
+      "name": "Numbuh One Unlock Location",
+      "region": "Stormalong 2",
+      "category": [
+        "Flapjack"
+      ],
+      "requires": "",
+      "x": 1330,
+      "y": 280
+    },
+    {
+      "name": "Flapjack Stage 3: Completion",
+      "region": "Stormalong 3",
+      "category": [
+        "Flapjack"
+      ],
+      "requires": "",
+      "x": 1452,
+      "y": 280
+    },
+    {
+      "name": "Flapjack Stage 3: Points",
+      "region": "Stormalong 3",
+      "category": [
+        "Flapjack"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 1452,
+      "y": 280
+    },
+    {
+      "name": "Flapjack Stage 3: Multiplayer Stage Unlock",
+      "region": "Stormalong 3",
+      "category": [
+        "Flapjack"
+      ],
+      "requires": "",
+      "x": 1452,
+      "y": 280
+    },
+    {
+      "name": "Kids Next Door Stage 1: Completion",
+      "region": "Treehouse",
+      "category": [
+        "Kids Next Door"
+      ],
+      "requires": "|Numbuh One|",
+      "x": 138,
+      "y": 582
+    },
+    {
+      "name": "Kids Next Door Stage 1: Points",
+      "region": "Treehouse",
+      "category": [
+        "Kids Next Door"
+      ],
+      "requires": "|Numbuh One|",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 138,
+      "y": 582
+    },
+    {
+      "name": "Kids Next Door Stage 2: Completion",
+      "region": "Treehouse 2",
+      "category": [
+        "Kids Next Door"
+      ],
+      "requires": "",
+      "x": 260,
+      "y": 582
+    },
+    {
+      "name": "Kids Next Door Stage 2: Points",
+      "region": "Treehouse 2",
+      "category": [
+        "Kids Next Door"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 260,
+      "y": 582
+    },
+    {
+      "name": "Final Boss: Points",
+      "region": "Final Boss",
+      "category": [
+        "Final Boss"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 795,
+      "y": 1185
+    },
+    {
+      "name": "Kids Next Door Stage 3: Completion",
+      "region": "Treehouse 3",
+      "category": [
+        "Kids Next Door"
+      ],
+      "requires": "",
+      "x": 381,
+      "y": 582
+    },
+    {
+      "name": "Kids Next Door Stage 3: Points",
+      "region": "Treehouse 3",
+      "category": [
+        "Kids Next Door"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 381,
+      "y": 582
+    },
+    {
+      "name": "Kids Next Door Stage 3: Multiplayer Stage Unlock",
+      "region": "Treehouse 3",
+      "category": [
+        "Kids Next Door"
+      ],
+      "requires": "",
+      "x": 381,
+      "y": 582
+    },
+    {
+      "name": "Blossom Unlock Location",
+      "region": "The City of Townsville",
+      "category": [
+        "Powerpuff Girls"
+      ],
+      "requires": "",
+      "x": 677,
+      "y": 582
+    },
+    {
+      "name": "Bubbles Unlock Location",
+      "region": "The City of Townsville",
+      "category": [
+        "Powerpuff Girls"
+      ],
+      "requires": "",
+      "x": 677,
+      "y": 582
+    },
+    {
+      "name": "Powerpuff Girls Stage 1: Completion",
+      "region": "The City of Townsville",
+      "category": [
+        "Powerpuff Girls"
+      ],
+      "requires": "|Bubbles|",
+      "x": 677,
+      "y": 582
+    },
+    {
+      "name": "Powerpuff Girls Stage 1: Points",
+      "region": "The City of Townsville",
+      "category": [
+        "Powerpuff Girls"
+      ],
+      "requires": "|Bubbles|",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 677,
+      "y": 582
+    },
+    {
+      "name": "Powerpuff Girls Stage 2: Completion",
+      "region": "The City of Townsville 2",
+      "category": [
+        "Powerpuff Girls"
+      ],
+      "requires": "",
+      "x": 795,
+      "y": 582
+    },
+    {
+      "name": "Powerpuff Girls Stage 2: Points",
+      "region": "The City of Townsville 2",
+      "category": [
+        "Powerpuff Girls"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 795,
+      "y": 582
+    },
+    {
+      "name": "Powerpuff Girls Stage 3: Completion",
+      "region": "The City of Townsville 3",
+      "category": [
+        "Powerpuff Girls"
+      ],
+      "requires": "",
+      "x": 917,
+      "y": 582
+    },
+    {
+      "name": "Powerpuff Girls Stage 3: Points",
+      "region": "The City of Townsville 3",
+      "category": [
+        "Powerpuff Girls"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 917,
+      "y": 582
+    },
+    {
+      "name": "Powerpuff Girls Stage 3: Multiplayer Level Unlock",
+      "region": "The City of Townsville 3",
+      "category": [
+        "Powerpuff Girls"
+      ],
+      "requires": "",
+      "x": 917,
+      "y": 582
+    },
+    {
+      "name": "Foster's Home Stage 1: Completion",
+      "region": "Foster's Home For Imaginary Friends",
+      "category": [
+        "Foster's Home"
+      ],
+      "requires": "",
+      "x": 1210,
+      "y": 582
+    },
+    {
+      "name": "Foster's Home Stage 1: Points",
+      "region": "Foster's Home For Imaginary Friends",
+      "category": [
+        "Foster's Home"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 1210,
+      "y": 582
+    },
+    {
+      "name": "Mac and Bloo Unlock Location",
+      "region": "Foster's Home For Imaginary Friends",
+      "category": [
+        "Foster's Home"
+      ],
+      "requires": "",
+      "x": 1210,
+      "y": 582
+    },
+    {
+      "name": "Foster's Home Stage 2: Completion",
+      "region": "Foster's Home For Imaginary Friends 2",
+      "category": [
+        "Foster's Home"
+      ],
+      "requires": "|Mac and Bloo|",
+      "x": 1330,
+      "y": 582
+    },
+    {
+      "name": "Foster's Home Stage 2: Dirty Laundry Score 70%+",
+      "region": "Foster's Home For Imaginary Friends 2",
+      "category": [
+        "Minigame",
+        "Foster's Home"
+      ],
+      "requires": "|Mac and Bloo|",
+      "x": 1330,
+      "y": 567
+    },
+    {
+      "name": "Foster's Home Stage 2: Points",
+      "region": "Foster's Home For Imaginary Friends 2",
+      "category": [
+        "Foster's Home"
+      ],
+      "requires": "|Mac and Bloo|",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 1330,
+      "y": 582
+    },
+    {
+      "name": "Foster's Home Stage 3: Completion",
+      "region": "Foster's Home For Imaginary Friends 3",
+      "category": [
+        "Foster's Home"
+      ],
+      "requires": "",
+      "x": 1452,
+      "y": 582
+    },
+    {
+      "name": "Foster's Home Stage 3: Points",
+      "region": "Foster's Home For Imaginary Friends 3",
+      "category": [
+        "Foster's Home"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 1452,
+      "y": 582
+    },
+    {
+      "name": "Foster's Home Stage 3: Multiplayer Stage Unlock",
+      "region": "Foster's Home For Imaginary Friends 3",
+      "category": [
+        "Foster's Home"
+      ],
+      "requires": "",
+      "x": 1452,
+      "y": 582
+    },
+    {
+      "name": "Dexter Unlock Location",
+      "region": "Dexter's Laboratory",
+      "category": [
+        "Dexter's Lab"
+      ],
+      "requires": "",
+      "x": 138,
+      "y": 885
+    },
+    {
+      "name": "Dexter's Lab Stage 1: Completion",
+      "region": "Dexter's Laboratory",
+      "category": [
+        "Dexter's Lab"
+      ],
+      "requires": "|Dexter|",
+      "x": 138,
+      "y": 885
+    },
+    {
+      "name": "Monkey Unlock Location",
+      "region": "Dexter's Laboratory",
+      "category": [
+        "Dexter's Lab"
+      ],
+      "requires": "|Dexter|",
+      "x": 138,
+      "y": 885
+    },
+    {
+      "name": "Dexter's Lab Stage 1: Security System Score 70%+",
+      "region": "Dexter's Laboratory",
+      "category": [
+        "Minigame",
+        "Dexter's Lab"
+      ],
+      "requires": "|Dexter|",
+      "x": 138,
+      "y": 870
+    },
+    {
+      "name": "Dexter's Lab Stage 1: Points",
+      "region": "Dexter's Laboratory",
+      "category": [
+        "Dexter's Lab"
+      ],
+      "requires": "|Dexter|",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 138,
+      "y": 885
+    },
+    {
+      "name": "Dexter's Lab Stage 2: Completion",
+      "region": "Dexter's Laboratory 2",
+      "category": [
+        "Dexter's Lab"
+      ],
+      "requires": "",
+      "x": 260,
+      "y": 885
+    },
+    {
+      "name": "Dexter's Lab Stage 2: Points",
+      "region": "Dexter's Laboratory 2",
+      "category": [
+        "Dexter's Lab"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 260,
+      "y": 885
+    },
+    {
+      "name": "Dexter's Lab Stage 3: Completion",
+      "region": "Dexter's Laboratory 3",
+      "category": [
+        "Dexter's Lab"
+      ],
+      "requires": "",
+      "x": 381,
+      "y": 885
+    },
+    {
+      "name": "Dexter's Lab Stage 3: Points",
+      "region": "Dexter's Laboratory 3",
+      "category": [
+        "Dexter's Lab"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 381,
+      "y": 885
+    },
+    {
+      "name": "Dexter's Lab Stage 3 Multiplayer Stage Unlock",
+      "region": "Dexter's Laboratory 3",
+      "category": [
+        "Dexter's Lab"
+      ],
+      "requires": "",
+      "x": 381,
+      "y": 885
+    },
+    {
+      "name": "Grim Unlock Location",
+      "region": "The Grim Adventures",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "",
+      "x": 646,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 1: Completion",
+      "region": "The Grim Adventures",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "|Grim|",
+      "x": 646,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 1: Points",
+      "region": "The Grim Adventures",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "|Grim|",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 646,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 2: Completion",
+      "region": "The Grim Adventures 2",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "",
+      "x": 720,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 2: Points",
+      "region": "The Grim Adventures 2",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 720,
+      "y": 885
+    },
+    {
+      "name": "Billy and Mandy Unlock Location",
+      "region": "The Grim Adventures 2",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "",
+      "x": 720,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 3: Completion",
+      "region": "The Grim Adventures 3",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "|Billy and Mandy|",
+      "x": 795,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 3: Points",
+      "region": "The Grim Adventures 3",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "|Billy and Mandy|",
+      "x": 795,
+      "y": 885,
+      "place_item_category": [
+        "Points"
+      ]
+    },
+    {
+      "name": "The Grim Adventures Stage 3: Multiplayer Stage Unlock",
+      "region": "The Grim Adventures 3",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "|Billy and Mandy|",
+      "x": 795,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 4: Completion",
+      "region": "The Grim Adventures 4",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "|Grim|",
+      "x": 871,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 4: Points",
+      "region": "The Grim Adventures 4",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "|Grim|",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 871,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 5: Completion",
+      "region": "The Grim Adventures 5",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "",
+      "x": 946,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 5: Points",
+      "region": "The Grim Adventures 5",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 946,
+      "y": 885
+    },
+    {
+      "name": "The Grim Adventures Stage 5: Multiplayer Stage Unlock",
+      "region": "The Grim Adventures 5",
+      "category": [
+        "The Grim Adventures"
+      ],
+      "requires": "",
+      "x": 946,
+      "y": 885
+    },
+    {
+      "name": "Samurai Jack Stage 1: Completion",
+      "region": "Samurai Jack: The Future",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "",
+      "x": 1211,
+      "y": 885
+    },
+    {
+      "name": "Samurai Jack Stage 1: Points",
+      "region": "Samurai Jack: The Future",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 1211,
+      "y": 885
+    },
+    {
+      "name": "Samurai Jack Unlock Location",
+      "region": "Samurai Jack: The Future",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "",
+      "x": 1211,
+      "y": 885
+    },
+    {
+      "name": "Samurai Jack Stage 3: Completion",
+      "region": "Samurai Jack: The Future 3",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "|Samurai Jack|",
+      "x": 1377,
+      "y": 885
+    },
+    {
+      "name": "Samurai Jack Stage 3: Points",
+      "region": "Samurai Jack: The Future 3",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "|Samurai Jack|",
+      "x": 1377,
+      "y": 885,
+      "place_item_category": [
+        "Points"
+      ]
+    },
+    {
+      "name": "Samurai Jack Stage 3: Marksman Jack Score 70%+",
+      "region": "Samurai Jack: The Future 3",
+      "category": [
+        "Minigame",
+        "Samurai Jack"
+      ],
+      "requires": "|Samurai Jack|",
+      "x": 1377,
+      "y": 870
+    },
+    {
+      "name": "Samurai Jack Stage 2: Multiplayer Stage Unlock",
+      "region": "Samurai Jack: The Future 2",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "",
+      "x": 1297,
+      "y": 885
+    },
+    {
+      "name": "Samurai Jack Stage 2: Completion",
+      "region": "Samurai Jack: The Future 2",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "",
+      "x": 1297,
+      "y": 885
+    },
+    {
+      "name": "Samurai Jack Stage 2: Points",
+      "region": "Samurai Jack: The Future 2",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 1297,
+      "y": 885
+    },
+    {
+      "name": "Samurai Jack Stage 4: Completion",
+      "region": "Samurai Jack: The Future 4",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "",
+      "x": 1460,
+      "y": 885
+    },
+    {
+      "name": "Samurai Jack Stage 4: Points",
+      "region": "Samurai Jack: The Future 4",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "",
+      "place_item_category": [
+        "Points"
+      ],
+      "x": 1460,
+      "y": 885
+    },
+    {
+      "name": "Captain Planet Unlock Location",
+      "region": "Samurai Jack: The Future 4",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "",
+      "x": 1460,
+      "y": 885
+    },
+    {
+      "name": "Samurai Jack Stage 4: Multiplayer Stage Unlock",
+      "region": "Samurai Jack: The Future 4",
+      "category": [
+        "Samurai Jack"
+      ],
+      "requires": "",
+      "x": 1460,
+      "y": 885
+    },
+    {
+      "name": "Win Arcade Mode Once",
+      "region": "Arcade Mode",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "",
+      "x": 41,
+      "y": 39
+    },
+    {
+      "name": "Win Arcade Mode with a Ben 10 Character",
+      "region": "Arcade Mode 1",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Ben 10:1|",
+      "x": 41,
+      "y": 105
+    },
+    {
+      "name": "Win Arcade Mode with a Superhero",
+      "region": "Arcade Mode 2",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Superhero:1|",
+      "x": 41,
+      "y": 168
+    },
+    {
+      "name": "Win Arcade Mode with a Child",
+      "region": "Arcade Mode 3",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Child:1|",
+      "x": 41,
+      "y": 232
+    },
+    {
+      "name": "Win Arcade Mode with a Duo",
+      "region": "Arcade Mode 4",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Duo:1|",
+      "x": 41,
+      "y": 300
+    },
+    {
+      "name": "Win Arcade Mode with Flapjack or K'Nuckles",
+      "region": "Arcade Mode 5",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Flapjack:1|",
+      "x": 41,
+      "y": 364
+    },
+    {
+      "name": "Win Arcade Mode with a Powerpuff Girls Character",
+      "region": "Arcade Mode 6",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Powerpuff Girls:1|",
+      "x": 41,
+      "y": 432
+    },
+    {
+      "region": "Arcade Mode 7",
+      "name": "Win Arcade Mode with a Kids Next Door Character",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Kids Next Door:1|",
+      "x": 41,
+      "y": 494
+    },
+    {
+      "name": "Win Arcade Mode with Dexter or Monkey",
+      "region": "Arcade Mode 8",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Dexter's Lab:1|",
+      "x": 41,
+      "y": 560
+    },
+    {
+      "name": "Win Arcade Mode with a Grim Adventures Character",
+      "region": "Arcade Mode 9",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@The Grim Adventures:1|",
+      "x": 41,
+      "y": 626
+    },
+    {
+      "name": "Win Arcade Mode with a Character from Samurai Jack",
+      "region": "Arcade Mode 10",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Samurai Jack:1|",
+      "x": 41,
+      "y": 690
+    },
+    {
+      "name": "Win Arcade Mode with a Villain",
+      "region": "Arcade Mode 11",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Villain:1|",
+      "x": 41,
+      "y": 756
+    },
+    {
+      "name": "Win Arcade Mode with a Supernatural Character",
+      "region": "Arcade Mode 12",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Supernatural:1|",
+      "x": 41,
+      "y": 822
+    },
+    {
+      "name": "Win Arcade Mode with a Shop Character",
+      "region": "Arcade Mode 13",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Purchase:1|",
+      "x": 41,
+      "y": 892
+    },
+    {
+      "name": "Win Arcade Mode with a Character Whose Name is in Their Show's Title",
+      "region": "Arcade Mode 14",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Title Character:1|",
+      "x": 41,
+      "y": 956
+    },
+    {
+      "name": "Win Arcade Mode with a Captain",
+      "region": "Arcade Mode 15",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Captain:1|",
+      "x": 41,
+      "y": 1022
+    },
+    {
+      "name": "Win Arcade Mode with 5 Unique Characters",
+      "region": "Arcade Mode",
+      "category": [
+        "Simple Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Character:5|",
+      "x": 41,
+      "y": 39
+    },
+    {
+      "region": "Arcade Mode",
+      "name": "Win Arcade Mode with 10 Unique Characters",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Character:10|",
+      "x": 110,
+      "y": 39
+    },
+    {
+      "name": "Win Arcade Mode with 15 Unique Characters",
+      "region": "Arcade Mode",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Character:15|",
+      "x": 110,
+      "y": 39
+    },
+    {
+      "name": "Win Arcade Mode with 20 Unique Characters",
+      "region": "Arcade Mode",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Character:20|",
+      "x": 110,
+      "y": 39
+    },
+    {
+      "name": "Win Arcade Mode with 25 Unique Characters",
+      "region": "Arcade Mode",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Character:25|",
+      "x": 110,
+      "y": 39
+    },
+    {
+      "name": "Win Arcade Mode with All Characters",
+      "region": "Arcade Mode",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|@Character:26|",
+      "x": 110,
+      "y": 39
+    },
+    {
+      "name": "Defeat The Remote",
+      "region": "Final Boss",
+      "victory": true,
+      "category": [
+        "Final Boss"
+      ],
+      "requires": "",
+      "x": 795,
+      "y": 1185
+    },
+    {
+      "name": "Win Arcade Mode with Everyone",
+      "region": "Arcade Mode",
+      "victory": true,
+      "category": [
+        "Arcade"
+      ],
+      "requires": "|@Character:26|",
+      "x": 174,
+      "y": 39
+    },
+    {
+      "name": "Play as Ben 10",
+      "region": "Cartoon Network Punch Time Explosion XL 1",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Ben 10|",
+      "x": 20,
+      "y": 20
+    },
+    {
+      "name": "Play as Chowder",
+      "region": "Cartoon Network Punch Time Explosion XL 2",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Chowder|",
+      "x": 62,
+      "y": 20
+    },
+    {
+      "name": "Play as Buttercup",
+      "region": "Cartoon Network Punch Time Explosion XL 3",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Buttercup|",
+      "x": 102,
+      "y": 20
+    },
+    {
+      "region": "Cartoon Network Punch Time Explosion XL 4",
+      "name": "Play as Flapjack",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Flapjack|",
+      "x": 144,
+      "y": 20
+    },
+    {
+      "name": "Play as Captain K'Nuckles",
+      "region": "Cartoon Network Punch Time Explosion XL 5",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Captain K'Nuckles|",
+      "x": 20,
+      "y": 65
+    },
+    {
+      "name": "Play as Numbuh One",
+      "region": "Cartoon Network Punch Time Explosion XL 6",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Numbuh One|",
+      "x": 62,
+      "y": 65
+    },
+    {
+      "name": "Play as Bubbles",
+      "region": "Cartoon Network Punch Time Explosion XL 7",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Bubbles|",
+      "x": 102,
+      "y": 65
+    },
+    {
+      "name": "Play as Blossom",
+      "region": "Cartoon Network Punch Time Explosion XL 8",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Blossom|",
+      "x": 144,
+      "y": 65
+    },
+    {
+      "name": "Play as Mac and Bloo",
+      "region": "Cartoon Network Punch Time Explosion XL 9",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Mac and Bloo|",
+      "x": 20,
+      "y": 110
+    },
+    {
+      "name": "Play as Dexter",
+      "region": "Cartoon Network Punch Time Explosion XL 10",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Dexter|",
+      "x": 62,
+      "y": 110
+    },
+    {
+      "name": "Play as Monkey",
+      "region": "Cartoon Network Punch Time Explosion XL 11",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Monkey|",
+      "x": 102,
+      "y": 110
+    },
+    {
+      "name": "Play as Grim",
+      "region": "Cartoon Network Punch Time Explosion XL 12",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Grim|",
+      "x": 144,
+      "y": 110
+    },
+    {
+      "name": "Play as Billy and Mandy",
+      "region": "Cartoon Network Punch Time Explosion XL 13",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Billy and Mandy|",
+      "x": 20,
+      "y": 156
+    },
+    {
+      "name": "Play as Samurai Jack",
+      "region": "Cartoon Network Punch Time Explosion XL 14",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Samurai Jack|",
+      "x": 62,
+      "y": 156
+    },
+    {
+      "name": "Play as Captain Planet",
+      "region": "Cartoon Network Punch Time Explosion XL 15",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Captain Planet|",
+      "x": 102,
+      "y": 156
+    },
+    {
+      "region": "Cartoon Network Punch Time Explosion XL 16",
+      "name": "Play as Father",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Father|",
+      "x": 144,
+      "y": 156
+    },
+    {
+      "name": "Play as Vilgax",
+      "region": "Cartoon Network Punch Time Explosion XL 17",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Vilgax|",
+      "x": 20,
+      "y": 202
+    },
+    {
+      "name": "Play as Mojo Jojo",
+      "region": "Cartoon Network Punch Time Explosion XL 18",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Mojo Jojo|",
+      "x": 62,
+      "y": 202
+    },
+    {
+      "name": "Play as Kevin 11",
+      "region": "Cartoon Network Punch Time Explosion XL 19",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Kevin 11|",
+      "x": 102,
+      "y": 202
+    },
+    {
+      "name": "Play as Johnny Bravo",
+      "region": "Cartoon Network Punch Time Explosion XL 20",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Johnny Bravo|",
+      "x": 144,
+      "y": 202
+    },
+    {
+      "name": "Play as Him",
+      "region": "Cartoon Network Punch Time Explosion XL 21",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Him|",
+      "x": 20,
+      "y": 248
+    },
+    {
+      "name": "Play as Young Ben 10",
+      "region": "Cartoon Network Punch Time Explosion XL 22",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Young Ben 10|",
+      "x": 62,
+      "y": 248
+    },
+    {
+      "name": "Play as The Scotsman",
+      "region": "Cartoon Network Punch Time Explosion XL 23",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|The Scotsman|",
+      "x": 102,
+      "y": 248
+    },
+    {
+      "name": "Play as Hoss Delgato",
+      "region": "Cartoon Network Punch Time Explosion XL 24",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Hoss Delgato|",
+      "x": 144,
+      "y": 248
+    },
+    {
+      "name": "Play as The Toiletnator",
+      "region": "Cartoon Network Punch Time Explosion XL 25",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|The Toiletnator|",
+      "x": 39,
+      "y": 290
+    },
+    {
+      "name": "Play as Aku",
+      "region": "Cartoon Network Punch Time Explosion XL 26",
+      "category": [
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|Aku|",
+      "x": 81,
+      "y": 290
+    },
+    {
+      "name": "Win Arcade Mode with Ben 10",
+      "region": "Arcade Mode 1",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Ben 10|",
+      "x": 896,
+      "y": 73
+    },
+    {
+      "name": "Win Arcade Mode with Chowder",
+      "region": "Arcade Mode 2",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Chowder|",
+      "x": 1032,
+      "y": 73
+    },
+    {
+      "name": "Win Arcade Mode with Buttercup",
+      "region": "Arcade Mode 3",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Buttercup|",
+      "x": 1164,
+      "y": 73
+    },
+    {
+      "name": "Win Arcade Mode with Flapjack",
+      "region": "Arcade Mode 4",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Flapjack|",
+      "x": 1312,
+      "y": 73
+    },
+    {
+      "name": "Win Arcade Mode with Captain K'Nuckles",
+      "region": "Arcade Mode 5",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Captain K'Nuckles|",
+      "x": 896,
+      "y": 210
+    },
+    {
+      "name": "Win Arcade Mode with Numbuh One",
+      "region": "Arcade Mode 6",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Numbuh One|",
+      "x": 1032,
+      "y": 210
+    },
+    {
+      "name": "Win Arcade Mode with Bubbles",
+      "region": "Arcade Mode 7",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Bubbles|",
+      "x": 1164,
+      "y": 210
+    },
+    {
+      "name": "Win Arcade Mode with Blossom",
+      "region": "Arcade Mode 8",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Blossom|",
+      "x": 1312,
+      "y": 210
+    },
+    {
+      "name": "Win Arcade Mode with Mac and Bloo",
+      "region": "Arcade Mode 9",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Mac and Bloo|",
+      "x": 896,
+      "y": 348
+    },
+    {
+      "name": "Win Arcade Mode with Dexter",
+      "region": "Arcade Mode 10",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Dexter|",
+      "x": 1032,
+      "y": 348
+    },
+    {
+      "name": "Win Arcade Mode with Monkey",
+      "region": "Arcade Mode 11",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Monkey|",
+      "x": 1164,
+      "y": 348
+    },
+    {
+      "name": "Win Arcade Mode with Grim",
+      "region": "Arcade Mode 12",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Grim|",
+      "x": 1312,
+      "y": 348
+    },
+    {
+      "name": "Win Arcade Mode with Billy and Mandy",
+      "region": "Arcade Mode 13",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Billy and Mandy|",
+      "x": 896,
+      "y": 482
+    },
+    {
+      "name": "Win Arcade Mode with Samurai Jack",
+      "region": "Arcade Mode 14",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Samurai Jack|",
+      "x": 1032,
+      "y": 482
+    },
+    {
+      "name": "Win Arcade Mode with Captain Planet",
+      "region": "Arcade Mode 15",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Captain Planet|",
+      "x": 1164,
+      "y": 482
+    },
+    {
+      "name": "Win Arcade Mode with Father",
+      "region": "Arcade Mode 16",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Father|",
+      "x": 1312,
+      "y": 482
+    },
+    {
+      "name": "Win Arcade Mode with Vilgax",
+      "region": "Arcade Mode 17",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Vilgax|",
+      "x": 896,
+      "y": 618
+    },
+    {
+      "name": "Win Arcade Mode with Mojo Jojo",
+      "region": "Arcade Mode 18",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Mojo Jojo|",
+      "x": 1032,
+      "y": 618
+    },
+    {
+      "name": "Win Arcade Mode with Kevin 11",
+      "region": "Arcade Mode 19",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Kevin 11|",
+      "x": 1164,
+      "y": 618
+    },
+    {
+      "name": "Win Arcade Mode with Johnny Bravo",
+      "region": "Arcade Mode 20",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Johnny Bravo|",
+      "x": 1312,
+      "y": 618
+    },
+    {
+      "name": "Win Arcade Mode with Him",
+      "region": "Arcade Mode 21",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Him|",
+      "x": 896,
+      "y": 750
+    },
+    {
+      "name": "Win Arcade Mode with Young Ben 10",
+      "region": "Arcade Mode 22",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Young Ben 10|",
+      "x": 1032,
+      "y": 750
+    },
+    {
+      "name": "Win Arcade Mode with The Scotsman",
+      "region": "Arcade Mode 23",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|The Scotsman|",
+      "x": 1164,
+      "y": 750
+    },
+    {
+      "name": "Win Arcade Mode with Hoss Delgato",
+      "region": "Arcade Mode 24",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Hoss Delgato|",
+      "x": 1312,
+      "y": 750
+    },
+    {
+      "name": "Win Arcade Mode with The Toiletnator",
+      "region": "Arcade Mode 25",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|The Toiletnator|",
+      "x": 1032,
+      "y": 882
+    },
+    {
+      "name": "Win Arcade Mode with Aku",
+      "region": "Arcade Mode 26",
+      "category": [
+        "Full Arcade",
+        "Arcade"
+      ],
+      "requires": "|Aku|",
+      "x": 1164,
+      "y": 882
+    },
+    {
+      "name": "Break Into Sector V with The Toiletnator",
+      "region": "Treehouse",
+      "category": [
+        "Silly",
+        "Kids Next Door"
+      ],
+      "requires": "|The Toiletnator| AND |Numbuh One|",
+      "x": 138,
+      "y": 567
+    },
+    {
+      "name": "Perform a Random Synergy Attack",
+      "region": "Cartoon Network Punch Time Explosion XL",
+      "category": [
+        "Silly",
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|@Character:10| OR |Arcade|",
+      "x": 123,
+      "y": 300
+    },
+    {
+      "name": "Whiff a Punch Time Explosion",
+      "region": "Cartoon Network Punch Time Explosion XL",
+      "category": [
+        "Silly",
+        "Cartoon Network Punch Time Explosion XL"
+      ],
+      "requires": "|@Character:5|",
+      "x": 123,
+      "y": 300
+    },
+    {
+      "name": "Beat Ultimate Kevin 11 as Kevin 11",
+      "region": "Ben 10: Bellwood 3",
+      "category": [
+        "Mirror",
+        "Ben 10"
+      ],
+      "requires": "|Kevin 11|",
+      "x": 917,
+      "y": 265
+    },
+    {
+      "name": "Beat Aku's Boss fight as Aku",
+      "region": "Dexter's Laboratory 3",
+      "category": [
+        "Mirror",
+        "Dexter's Lab"
+      ],
+      "requires": "|Aku|",
+      "x": 381,
+      "y": 870
+    },
+    {
+      "name": "Free Chowder as Chowder",
+      "region": "Chowder: Marzipan 2",
+      "category": [
+        "Mirror",
+        "Chowder"
+      ],
+      "requires": "|Chowder|",
+      "x": 226,
+      "y": 265
+    },
+    {
+      "name": "Free Buttercup as Buttercup",
+      "region": "Ben 10: Bellwood",
+      "category": [
+        "Mirror",
+        "Ben 10"
+      ],
+      "requires": "|Buttercup|",
+      "x": 677,
+      "y": 265
+    },
+    {
+      "name": "Free Numbuh One as Numbuh One",
+      "region": "Stormalong 2",
+      "category": [
+        "Mirror",
+        "Flapjack"
+      ],
+      "requires": "|Numbuh One|",
+      "x": 1330,
+      "y": 265
+    },
+    {
+      "name": "Beat Toiletnator as Toiletnator",
+      "region": "Treehouse 3",
+      "category": [
+        "Mirror",
+        "Kids Next Door"
+      ],
+      "requires": "|The Toiletnator|",
+      "x": 381,
+      "y": 567
+    },
+    {
+      "name": "Free Mac and Bloo as Mac and Bloo",
+      "region": "Foster's Home For Imaginary Friends",
+      "category": [
+        "Mirror",
+        "Foster's Home"
+      ],
+      "requires": "|Mac and Bloo|",
+      "x": 1210,
+      "y": 567
+    },
+    {
+      "name": "Free Billy and Mandy as Billy and Mandy",
+      "region": "The Grim Adventures 2",
+      "category": [
+        "Mirror",
+        "The Grim Adventures"
+      ],
+      "requires": "|Billy and Mandy|",
+      "x": 720,
+      "y": 870
+    },
+    {
+      "name": "Free Samurai Jack as Samurai Jack",
+      "region": "Samurai Jack: The Future",
+      "category": [
+        "Mirror",
+        "Samurai Jack"
+      ],
+      "requires": "|Samurai Jack|",
+      "x": 1211,
+      "y": 870
+    }
+  ]
+}

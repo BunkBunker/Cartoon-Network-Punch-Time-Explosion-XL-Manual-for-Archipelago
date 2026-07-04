@@ -1,0 +1,114 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.options.schema.json",
+    "_comment": "Add a _ before an option name to comment it out and it wont be added to the apworld",
+    "core": {
+        "goal":{
+            "_comment": [
+                "Using 'goal' as the name of an option let you override some of the generated goal parameters"
+            ],
+            "display_name": "The End Objective",
+            "description": [
+				"How do you want to play this?:",
+				"Defeat The Remote - Collect the 5 Planeteer Rings and defeat the Final Boss: Space Ghost's Remote Control",
+				"Win Arcade Mode with Everyone - Unlock every Playable Character and finish their Arcade Mode"
+			],
+            "aliases": {"easiest": 0},
+            "hidden": false
+        },
+        "death_link": {
+            "default": false
+        },
+        "filler_traps": {
+            "_comment": "Using values here let you set a 'recommended' filler_trap percentage or even a default percentage",
+            "values": {
+                "recommended": 20
+            }
+        }
+    },
+    "user": {
+        "Character_Shop_enabled":{
+            "description": [
+                "Adds the Shop locations for Characters (8 locations)",
+                "Two location groups of 1200 and 1500 points"
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Shop"
+        },
+        "Stage_Shop_enabled":{
+            "description": [
+                "Adds the Shop locations for Multiplayer Stages (5 locations)",
+                "Each costs 1000 points"
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Shop"
+        },
+        "Skin_Shop_enabled":{
+            "description": [
+                "Adds the Shop locations for Character Skins (26 locations)",
+                "Each costs 500 Points, adds in Character Skin filler"
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Shop"
+        },
+        "Clip_Shop_enabled":{
+            "description": [
+                "Adds the Shop locations for Show Clips (30 locations)",
+                "Each costs 250 points and are unlocked in pairs"
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Shop"
+        },
+        "Simple_Arcade_enabled":{
+            "description": [
+                "Adds locations in the Arcade Mode",
+                "These are more generalized",
+                "Reccomended on for Arcade Goal"
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Arcade"
+        },
+        "Full_Arcade_enabled":{
+            "description": [
+                "Adds locations in the Arcade Mode",
+                "These are per specific character",
+                "Reccomended on for Arcade Goal"
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Arcade"
+        },
+        "Minigame_Checks_Score_Over_70":{
+            "description": [
+                "Score over 70% in various Story Mode Minigames",
+                "Each are in Stages that require specific characters"
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Extra Checks"
+        },
+        "Silly_Extra_Checks":{
+            "description": [
+                "A few extra checks, they're silly"
+            ],
+            "type": "Toggle",
+            "default": true,
+            "group": "Extra Checks"
+        },
+        "Mirror_Checks":{
+            "description": [
+                "Story Mode Mirror matches, for either Boss fights as their playable forms,",
+                "or freeing heros from the control of The Remote.",
+                "Does NOT include the many times you fight Father, Vilgax, and Mojo Jojo."
+            ],
+            "type": "Toggle",
+            "default": false,
+            "group": "Extra Checks"
+        }
+    }
+
+}

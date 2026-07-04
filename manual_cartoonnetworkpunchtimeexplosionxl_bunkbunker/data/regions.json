@@ -1,0 +1,560 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+  "Cartoon Network Punch Time Explosion XL": {
+    "starting": true,
+    "connects_to": [
+      "Final Boss",
+      "Chowder: Marzipan",
+      "Ben 10: Bellwood",
+      "The City of Townsville",
+      "Stormalong",
+      "Foster's Home For Imaginary Friends",
+      "Dexter's Laboratory",
+      "The Grim Adventures",
+      "Samurai Jack: The Future",
+      "Treehouse"
+    ],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 1": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 2": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 3": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 4": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 5": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 6": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 7": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 8": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 9": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 10": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 11": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 12": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 13": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 14": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 15": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 16": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 17": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 18": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 19": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 20": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 21": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 22": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 23": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 24": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 25": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Cartoon Network Punch Time Explosion XL 26": {
+    "starting": true,
+    "connects_to": [],
+    "requires": "",
+    "map": "Cartoon Network Punch Time Explosion XL"
+  },
+  "Shop": {
+    "starting": true,
+    "connects_to": [
+      "Shop 2",
+      "Shop 3",
+      "Shop 4",
+      "Shop 5"
+    ],
+    "requires": "",
+    "map": "Shop"
+  },
+  "Shop 2": {
+    "connects_to": [],
+    "requires": "",
+    "map": "Shop"
+  },
+  "Shop 3": {
+    "connects_to": [],
+    "requires": "",
+    "map": "Shop"
+  },
+  "Shop 4": {
+    "connects_to": [],
+    "requires": "",
+    "map": "Shop"
+  },
+  "Shop 5": {
+    "connects_to": [],
+    "requires": "",
+    "map": "Shop"
+  },
+  "Chowder: Marzipan": {
+    "connects_to": [
+      "Chowder: Marzipan 2",
+      "Chowder: Marzipan 3",
+      "Chowder: Marzipan 4"
+    ],
+    "requires": "|Marzipan City|",
+    "map": "Story Mode"
+  },
+  "Chowder: Marzipan 2": {
+    "connects_to": [],
+    "requires": "|Marzipan City|",
+    "map": "Story Mode"
+  },
+  "Chowder: Marzipan 3": {
+    "connects_to": [],
+    "requires": "|Marzipan City|",
+    "map": "Story Mode"
+  },
+  "Chowder: Marzipan 4": {
+    "connects_to": [],
+    "requires": "|Marzipan City|",
+    "map": "Story Mode"
+  },
+  "Ben 10: Bellwood": {
+    "connects_to": [
+      "Ben 10: Bellwood 2",
+      "Ben 10: Bellwood 3"
+    ],
+    "requires": "|Bellwood|",
+    "map": "Story Mode"
+  },
+  "Ben 10: Bellwood 2": {
+    "connects_to": [],
+    "requires": "|Bellwood|",
+    "map": "Story Mode"
+  },
+  "Ben 10: Bellwood 3": {
+    "connects_to": [],
+    "requires": "|Bellwood|",
+    "map": "Story Mode"
+  },
+  "The City of Townsville": {
+    "connects_to": [
+      "The City of Townsville 2",
+      "The City of Townsville 3"
+    ],
+    "requires": "|Townsville|",
+    "map": "Story Mode"
+  },
+  "The City of Townsville 2": {
+    "connects_to": [],
+    "requires": "|Townsville|",
+    "map": "Story Mode"
+  },
+  "The City of Townsville 3": {
+    "connects_to": [],
+    "requires": "|Townsville|",
+    "map": "Story Mode"
+  },
+  "Stormalong": {
+    "connects_to": [
+      "Stormalong 2",
+      "Stormalong 3"
+    ],
+    "requires": "|Stormalong Harbor|",
+    "map": "Story Mode"
+  },
+  "Stormalong 2": {
+    "connects_to": [],
+    "requires": "|Stormalong Harbor|",
+    "map": "Story Mode"
+  },
+  "Stormalong 3": {
+    "connects_to": [],
+    "requires": "|Stormalong Harbor|",
+    "map": "Story Mode"
+  },
+  "Foster's Home For Imaginary Friends": {
+    "connects_to": [
+      "Foster's Home For Imaginary Friends 2",
+      "Foster's Home For Imaginary Friends 3"
+    ],
+    "requires": "|Foster's Home|",
+    "map": "Story Mode"
+  },
+  "Foster's Home For Imaginary Friends 2": {
+    "connects_to": [],
+    "requires": "|Foster's Home|",
+    "map": "Story Mode"
+  },
+  "Foster's Home For Imaginary Friends 3": {
+    "connects_to": [],
+    "requires": "|Foster's Home|",
+    "map": "Story Mode"
+  },
+  "Dexter's Laboratory": {
+    "connects_to": [
+      "Dexter's Laboratory 2",
+      "Dexter's Laboratory 3"
+    ],
+    "requires": "|Dexter's Lab|",
+    "map": "Story Mode"
+  },
+  "Dexter's Laboratory 2": {
+    "connects_to": [],
+    "requires": "|Dexter's Lab|",
+    "map": "Story Mode"
+  },
+  "Dexter's Laboratory 3": {
+    "connects_to": [],
+    "requires": "|Dexter's Lab|",
+    "map": "Story Mode"
+  },
+  "The Grim Adventures": {
+    "connects_to": [
+      "The Grim Adventures 2",
+      "The Grim Adventures 3",
+      "The Grim Adventures 4",
+      "The Grim Adventures 5"
+    ],
+    "requires": "|Endsville|",
+    "map": "Story Mode"
+  },
+  "The Grim Adventures 2": {
+    "connects_to": [],
+    "requires": "|Endsville|",
+    "map": "Story Mode"
+  },
+  "The Grim Adventures 3": {
+    "connects_to": [],
+    "requires": "|Endsville|",
+    "map": "Story Mode"
+  },
+  "The Grim Adventures 4": {
+    "connects_to": [],
+    "requires": "|Endsville|",
+    "map": "Story Mode"
+  },
+  "The Grim Adventures 5": {
+    "connects_to": [],
+    "requires": "|Endsville|",
+    "map": "Story Mode"
+  },
+  "Samurai Jack: The Future": {
+    "connects_to": [
+      "Samurai Jack: The Future 2",
+      "Samurai Jack: The Future 3",
+      "Samurai Jack: The Future 4"
+    ],
+    "requires": "|The Future|",
+    "map": "Story Mode"
+  },
+  "Samurai Jack: The Future 2": {
+    "connects_to": [],
+    "requires": "|The Future|",
+    "map": "Story Mode"
+  },
+  "Samurai Jack: The Future 3": {
+    "connects_to": [],
+    "requires": "|The Future|",
+    "map": "Story Mode"
+  },
+  "Samurai Jack: The Future 4": {
+    "connects_to": [],
+    "requires": "|The Future|",
+    "map": "Story Mode"
+  },
+  "Treehouse": {
+    "connects_to": [
+      "Treehouse 2",
+      "Treehouse 3"
+    ],
+    "requires": "|Sector V|",
+    "map": "Story Mode"
+  },
+  "Treehouse 2": {
+    "connects_to": [],
+    "requires": "|Sector V|",
+    "map": "Story Mode"
+  },
+  "Treehouse 3": {
+    "connects_to": [],
+    "requires": "|Sector V|",
+    "map": "Story Mode"
+  },
+  "Final Boss": {
+    "connects_to": [],
+    "requires": "|Earth Planeteer Ring| AND |Fire Planeteer Ring| AND |Water Planeteer Ring| AND |Wind Planeteer Ring| AND |Heart Planeteer Ring| ",
+    "map": "Story Mode"
+  },
+  "Arcade Mode": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 1": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 2": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 3": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 4": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 5": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 6": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 7": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 8": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 9": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 10": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 11": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 12": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 13": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 14": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 15": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 16": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 17": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 18": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 19": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 20": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 21": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 22": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 23": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 24": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 25": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  },
+  "Arcade Mode 26": {
+    "connects_to": [],
+    "starting": true,
+    "requires": "|Arcade| OR (|@Character:13| AND |Easy Mode|)",
+    "map": "Arcade Mode"
+  }
+}

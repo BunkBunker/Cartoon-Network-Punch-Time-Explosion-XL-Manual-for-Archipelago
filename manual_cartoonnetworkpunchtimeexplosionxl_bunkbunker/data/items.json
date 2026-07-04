@@ -1,0 +1,479 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "count": 1,
+      "name": "Earth Planeteer Ring",
+      "category": [
+        "Planeteer Ring"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Fire Planeteer Ring",
+      "category": [
+        "Planeteer Ring"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Water Planeteer Ring",
+      "category": [
+        "Planeteer Ring"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Wind Planeteer Ring",
+      "category": [
+        "Planeteer Ring"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Heart Planeteer Ring",
+      "category": [
+        "Planeteer Ring"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Ben 10",
+      "category": [
+        "Character",
+        "Starter",
+        "Superhero",
+        "Ben 10",
+        "Title Character"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Chowder",
+      "category": [
+        "Character",
+        "Starter",
+        "Child",
+        "Duo",
+        "Title Character"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Buttercup",
+      "category": [
+        "Character",
+        "Starter",
+        "Child",
+        "Superhero",
+        "Powerpuff Girls"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Flapjack",
+      "category": [
+        "Character",
+        "Starter",
+        "Child",
+        "Flapjack",
+        "Title Character"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Captain K'Nuckles",
+      "category": [
+        "Character",
+        "Flapjack",
+        "Captain"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Numbuh One",
+      "category": [
+        "Character",
+        "Starter",
+        "Child",
+        "Kids Next Door"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Bubbles",
+      "category": [
+        "Character",
+        "Child",
+        "Superhero",
+        "Powerpuff Girls"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Blossom",
+      "category": [
+        "Character",
+        "Child",
+        "Superhero",
+        "Powerpuff Girls"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Mac and Bloo",
+      "category": [
+        "Character",
+        "Starter",
+        "Child",
+        "Duo"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Dexter",
+      "category": [
+        "Character",
+        "Starter",
+        "Child",
+        "Dexter's Lab",
+        "Title Character"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Monkey",
+      "category": [
+        "Character",
+        "Superhero",
+        "Dexter's Lab"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Grim",
+      "category": [
+        "Character",
+        "Supernatural",
+        "The Grim Adventures",
+        "Title Character"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Billy and Mandy",
+      "category": [
+        "Character",
+        "Starter",
+        "Child",
+        "Duo",
+        "The Grim Adventures",
+        "Title Character"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Samurai Jack",
+      "category": [
+        "Character",
+        "Samurai Jack",
+        "Title Character"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Captain Planet",
+      "category": [
+        "Character",
+        "Superhero",
+        "Title Character",
+        "Captain"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Father",
+      "category": [
+        "Character",
+        "Villain",
+        "Kids Next Door"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Vilgax",
+      "category": [
+        "Character",
+        "Villain",
+        "Ben 10"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Mojo Jojo",
+      "category": [
+        "Character",
+        "Villain",
+        "Powerpuff Girls"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Kevin 11",
+      "category": [
+        "Character",
+        "Superhero",
+        "Ben 10",
+        "Purchase"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Johnny Bravo",
+      "category": [
+        "Character",
+        "Purchase",
+        "Title Character"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Him",
+      "category": [
+        "Character",
+        "Villain",
+        "Powerpuff Girls",
+        "Purchase",
+        "Supernatural"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Young Ben 10",
+      "category": [
+        "Character",
+        "Superhero",
+        "Child",
+        "Ben 10",
+        "Purchase",
+        "Title Character"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "The Scotsman",
+      "category": [
+        "Character",
+        "Samurai Jack",
+        "Purchase"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Hoss Delgato",
+      "category": [
+        "Character",
+        "The Grim Adventures",
+        "Purchase"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "The Toiletnator",
+      "category": [
+        "Character",
+        "Villain",
+        "Kids Next Door",
+        "Purchase"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Aku",
+      "category": [
+        "Character",
+        "Villain",
+        "Samurai Jack",
+        "Purchase",
+        "Supernatural"
+      ],
+      "progression": true
+    },
+    {
+      "count": "5",
+      "name": "1500 Points for Character",
+      "category": [
+        "Points",
+        "Character Shop",
+        "Points for Character 1"
+      ],
+      "progression_skip_balancing": true
+    },
+    {
+      "count": "8",
+      "name": "1200 Points for Character",
+      "category": [
+        "Points",
+        "Character Shop",
+        "Points for Character 2"
+      ],
+      "progression_skip_balancing": true
+    },
+    {
+      "count": "8",
+      "name": "1000 Points for Stage",
+      "category": [
+        "Points",
+        "Stage Shop",
+        "Points for Stage"
+      ],
+      "progression_skip_balancing": true
+    },
+    {
+      "count": "20",
+      "name": "500 Points for 2 Clips",
+      "category": [
+        "Points",
+        "Clips Shop",
+        "Points for 2 Clips"
+      ],
+      "progression_skip_balancing": true
+    },
+    {
+      "count": "30",
+      "name": "500 Points for Skins",
+      "category": [
+        "Points",
+        "Skins Shop",
+        "Points for Skins"
+      ],
+      "progression_skip_balancing": true
+    },
+    {
+      "count": 1,
+      "name": "Marzipan City",
+      "category": [
+        "Stage"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Bellwood",
+      "category": [
+        "Stage"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Stormalong Harbor",
+      "category": [
+        "Stage"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Sector V",
+      "category": [
+        "Stage"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Townsville",
+      "category": [
+        "Stage"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Foster's Home",
+      "category": [
+        "Stage"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Dexter's Lab",
+      "category": [
+        "Stage"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Endsville",
+      "category": [
+        "Stage"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "The Future",
+      "category": [
+        "Stage"
+      ],
+      "progression": true
+    },
+    {
+      "count": "32",
+      "name": "0 Points for Bad Gameplay",
+      "category": [
+        "Points"
+      ],
+      "trap": true
+    },
+    {
+      "count": 1,
+      "name": "Arcade",
+      "category": [
+        "Mode"
+      ],
+      "progression": true
+    },
+    {
+      "count": 1,
+      "name": "Easy Mode",
+      "category": [
+        "Mode"
+      ],
+      "progression": true
+    }
+  ]
+}
